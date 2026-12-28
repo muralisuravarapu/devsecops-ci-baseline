@@ -1,5 +1,7 @@
 ## Branch Protection Validation
-Testing repository governance as Developer 1
+Testing repository governance as Developer 1.
+Validating automatic dismissal of stale reviewer approvals.
+
 # DevSecOps CI Baseline
 
 A hands-on security engineering portfolio project focused on designing, implementing and validating a reusable secure CI/CD foundation. The objective is to demonstrate cloud security architecture and practical DevSecOps expertise, not simply pipeline automation.
